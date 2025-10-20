@@ -1,0 +1,18 @@
+// Instalações
+npm i jest@29.7.0  @types/jest@29.5.13 ts-jest@29.2.5 -D
+npx jest --init
+npm i ts-node@10.9.2 -D
+
+// Padrão de arquivo de teste usando ts
+name.spec.ts
+name.test.ts
+
+// Executando um arquivo de teste específico
+npx jest src/sum.spec.ts
+
+
+// Executando todos os arquivos de teste
+npx jest
+
+// Supertest - Teste E2E
+npm i supertest@7.0.0 @types/supertest@6.0.2 -D
